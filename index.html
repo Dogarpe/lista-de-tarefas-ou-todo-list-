@@ -1,0 +1,80 @@
+<!-- Informamos que usamos html -->
+<!DOCTYPE html>
+
+<!-- Definimos o idioma do documento como português do Brasil -->
+<html lang="pt-BR">
+
+<!-- Configurações da página -->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Definimos o título da página -->
+    <title>Minha Lista de Tarefas</title>
+
+    <!-- Conectamos o CSS. -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<!-- Conteúdo Visual da página. -->
+
+<body>
+    <!-- Conteúdo principal da aplicação -->
+    <main class="container">
+
+        <!-- Cabeçalho da aplicação -->
+        <header>
+            <h1>Minha Lista de Tarefas</h1>
+            <p>Organize seu dia e acompanhe suas atividades.</p>
+        </header>
+
+        <!-- Agrupa partes do conteúdo -->
+        <section class="task-form">
+            <label for="taskInput" class="sr-only">Digite uma nova tarefa</label>
+            <input type="text" id="taskInput" placeholder="Digite uma nova tarefa...">
+            <button id="addButton" type="button">Adicionar</button>
+        </section>
+
+        <p id="errorMessage" class="error-message"></p>
+
+
+
+        <section class="filters">
+
+            <button class="filter-button active" data-filter="all">
+                Todas
+            </button>
+
+            <button class="filter-button" data-filter="pending">
+                Pendentes
+            </button>
+
+            <button class="filter-button" data-filter="completed">
+                Concluídas
+            </button>
+
+        </section>
+
+
+
+        <section class="task-list">
+
+            <h2>Minhas Tarefas</h2>
+
+            <!-- Lista de tarefas -->
+
+            <!-- id = Identificador único de um elemento -->
+            <!-- class = Identificaro utilizado para agrupar elmentos e aplicar estilos -->
+            <ul id="taskList">
+                <!-- As tarefas serão adicionadas aqui dinamicamente -->
+            </ul>
+        </section>
+
+    </main>
+
+    <!-- Conecta o JavaScript. -->
+    <script src="script.js"></script>
+</body>
+
+</html>
